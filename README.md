@@ -1,5 +1,8 @@
 # High-frequency geometry enhanced graph attention network for hyperspectral and multispectral image fusion
 High-frequency geometry enhanced graph attention network for hyperspectral and multispectral image fusion
+
+Published on Pattern Recognition
+
 10.1016/j.patcog.2026.113592
 
 # Abstract
