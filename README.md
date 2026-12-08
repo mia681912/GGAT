@@ -46,7 +46,10 @@ SDAGE: https://github.com/RSMagneto/SDAGE
 The parameter values can refer to the experimental section of the original text.
 
 # Experiment result
+## Quantitative evaluation
 <img width="1803" height="900" alt="图片" src="https://github.com/user-attachments/assets/664b4ced-ae70-4f5d-b086-8ac5c333f8d1" />
+
+## Visual result on real dataset
 <img width="2122" height="772" alt="图片" src="https://github.com/user-attachments/assets/43bd46ea-0923-4a1d-ad60-968e81144495" />
 
 
