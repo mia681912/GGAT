@@ -10,20 +10,16 @@ Fusing low-resolution hyperspectral images (LR-HSI) with high-resolution multisp
 
 # Model
 <img width="1946" height="1143" alt="图片" src="https://github.com/user-attachments/assets/62e9fb9b-e8ac-4be1-bbe2-2358cabb218f" />
+<img width="1975" height="600" alt="图片" src="https://github.com/user-attachments/assets/e7508336-f9d3-45c2-93f4-1a59e1e31493" />
 
 # Dataset
-CAVE, Harvard, Pavia Center, Ziyuan-01
-
-CAVE: http://www.cs.columbia.edu/CAVE/databases/
+## Synthetic datasets
+CAVE (http://www.cs.columbia.edu/CAVE/databases/), Harvard (http://vision.seas.harvard.edu/hyperspec/), Pavia Center (http://www.ehu.eus/ccwintco/index.php)
+## Real HS-MS dataset
+Ziyuan-01 (https://github.com/rs-lsl/CSSNet)
 
 How to make .mat dataset can refer to my blog:
 https://blog.csdn.net/fgjnghh/article/details/136590072?spm=1001.2014.3001.5502
-
-Harvard: http://vision.seas.harvard.edu/hyperspec/
-
-Pavia Center: http://www.ehu.eus/ccwintco/index.php
-
-Ziyuan-01 real HS-MS data: https://github.com/rs-lsl/CSSNet
 
 # Train the model
 python train.py --batch_size=2 
@@ -48,3 +44,9 @@ UAL: https://github.com/JiangtaoNie/UAL
 SDAGE: https://github.com/RSMagneto/SDAGE
 
 The parameter values can refer to the experimental section of the original text.
+
+# Experiment result
+<img width="1803" height="900" alt="图片" src="https://github.com/user-attachments/assets/664b4ced-ae70-4f5d-b086-8ac5c333f8d1" />
+<img width="2122" height="772" alt="图片" src="https://github.com/user-attachments/assets/43bd46ea-0923-4a1d-ad60-968e81144495" />
+
+
